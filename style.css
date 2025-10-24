@@ -1,0 +1,59 @@
+/* الأساسيات العامة */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease; /* سلاسة في التبديل */
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* شكل الحاوية */
+.container {
+  text-align: center;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* زر التبديل */
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background-color: #3498db;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* -------- Light Mode -------- */
+body.light {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+body.light .container {
+  background-color: white;
+}
+
+/* -------- Dark Mode -------- */
+body.dark {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+body.dark .container {
+  background-color: #2c2c2c;
+}
